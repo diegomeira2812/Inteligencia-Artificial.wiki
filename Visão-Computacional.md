@@ -10,3 +10,21 @@
 # Contorno satélite
 ![image](https://github.com/user-attachments/assets/672873c2-5b90-40fb-a0c2-6a029c04d5e3)
 ![image](https://github.com/user-attachments/assets/64f5bbf3-1264-4fdd-9545-5a582ac8de78)
+
+# Explicação de cada passo do processo
+* Carrega e converte a imagem para RGB e escala de cinza.
+
+* Aplica threshold para destacar regiões escuras.
+
+* Usa morfologia (fechamento + abertura) para limpar ruídos.
+
+* Aplica blur para suavizar detalhes pequenos.
+
+* Detecta bordas com Canny (menos sensível).
+
+* Encontra contornos e filtra os pequenos.
+
+* Desenha os contornos sobre a imagem original.
+
+* Exibe todas as etapas com matplotlib.
+
